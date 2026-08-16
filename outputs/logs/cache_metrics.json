@@ -1,0 +1,16 @@
+{
+  "tier1_hit_rate": 0.6636,
+  "tier2_hit_rate": 1.0,
+  "tier1_hits": 73,
+  "tier1_misses": 37,
+  "ocr_hits": 4,
+  "ocr_misses": 0,
+  "transcription_hits": 1,
+  "transcription_misses": 0,
+  "content_analyst_hits": 37,
+  "content_analyst_misses": 0,
+  "trust_analyst_hits": 36,
+  "trust_analyst_misses": 1,
+  "reasoner_hits": 15,
+  "reasoner_misses": 0
+}

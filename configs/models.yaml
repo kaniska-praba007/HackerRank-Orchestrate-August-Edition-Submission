@@ -1,0 +1,21 @@
+{
+  "flash_lite": {
+    "provider": "gemini",
+    "model_id": "gemini-2.5-flash-lite",
+    "purpose": [
+      "classification",
+      "routing",
+      "repair",
+      "lightweight_extraction"
+    ]
+  },
+  "flash": {
+    "provider": "gemini",
+    "model_id": "gemini-2.5-flash",
+    "purpose": [
+      "ocr_interpretation",
+      "voice_interpretation",
+      "reasoning"
+    ]
+  }
+}
