@@ -3,6 +3,7 @@
 venv/
 env/
 ENV/
+.env.example
 
 # Python cache and bytecode
 __pycache__/
